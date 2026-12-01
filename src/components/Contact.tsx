@@ -90,7 +90,7 @@ export const Contact = () => {
                 </div>
                 <CardTitle className="font-display text-xl" style={{
                 color: 'hsl(var(--contact-card-heading))'
-              }}>Otevírací doba - listopad 2026</CardTitle>
+              }}>Otevírací doba - prosinec 2026</CardTitle>
               </div>
             </CardHeader>
             <CardContent>
